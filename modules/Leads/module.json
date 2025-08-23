@@ -1,0 +1,19 @@
+{
+    "name": "Leads",
+    "alias": "leads",
+    "description": "M\u00f3dulo para gesti\u00f3n de leads y prospectos de clientes",
+    "keywords": [
+        "leads",
+        "prospects",
+        "clientes",
+        "crm"
+    ],
+    "priority": 0,
+    "providers": [
+        "Modules\\Leads\\Providers\\LeadsServiceProvider"
+    ],
+    "aliases": [],
+    "files": [],
+    "requires": [],
+    "active": 1
+}

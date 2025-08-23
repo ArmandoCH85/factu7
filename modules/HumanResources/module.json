@@ -1,0 +1,13 @@
+{
+    "name": "HumanResources",
+    "alias": "humanresources",
+    "description": "Módulo de Recursos Humanos para gestión de trabajadores, horarios, asistencia y pagos",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\HumanResources\\Providers\\HumanResourcesServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

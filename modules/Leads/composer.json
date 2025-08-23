@@ -1,0 +1,23 @@
+{
+    "name": "nwidart/leads",
+    "description": "Módulo para gestión de leads y prospectos",
+    "type": "laravel-module",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Facturador PRO 7",
+            "email": "support@facturadorpro.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Leads\\": ""
+        }
+    }
+}
